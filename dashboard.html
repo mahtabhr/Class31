@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Minimal Dashboard</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    body {
+      background: linear-gradient(135deg, #667eea, #764ba2);
+    }
+  </style>
+</head>
+
+<body class="min-h-screen flex text-white">
+
+  <!-- Sidebar -->
+  <aside class="w-64 m-4 rounded-2xl
+                bg-white/20 backdrop-blur-lg
+                border border-white/30
+                p-6 hidden md:block">
+
+    <h1 class="text-2xl font-semibold mb-8">Dashboard</h1>
+
+    <nav class="space-y-4 text-white/80">
+      <a href="#" class="block hover:text-white">Home</a>
+      <a href="#" class="block hover:text-white">Analytics</a>
+      <a href="#" class="block hover:text-white">Users</a>
+      <a href="#" class="block hover:text-white">Settings</a>
+    </nav>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="flex-1 p-6">
+
+    <!-- Top Bar -->
+    <div class="flex justify-between items-center mb-8
+                bg-white/20 backdrop-blur-lg
+                border border-white/30
+                rounded-2xl px-6 py-4">
+
+      <h2 class="text-xl font-semibold">Overview</h2>
+      <div class="text-sm text-white/80">Hello, Admin</div>
+    </div>
+
+    <!-- Cards -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+      <div class="p-6 rounded-2xl
+                  bg-white/20 backdrop-blur-lg
+                  border border-white/30">
+        <p class="text-white/70 text-sm">Users</p>
+        <h3 class="text-3xl font-semibold mt-2">1,240</h3>
+      </div>
+
+      <div class="p-6 rounded-2xl
+                  bg-white/20 backdrop-blur-lg
+                  border border-white/30">
+        <p class="text-white/70 text-sm">Revenue</p>
+        <h3 class="text-3xl font-semibold mt-2">$12.4k</h3>
+      </div>
+
+      <div class="p-6 rounded-2xl
+                  bg-white/20 backdrop-blur-lg
+                  border border-white/30">
+        <p class="text-white/70 text-sm">Growth</p>
+        <h3 class="text-3xl font-semibold mt-2">+18%</h3>
+      </div>
+
+    </div>
+
+    <!-- Section -->
+    <div class="mt-8 p-6 rounded-2xl
+                bg-white/20 backdrop-blur-lg
+                border border-white/30">
+
+      <h3 class="text-lg font-semibold mb-4">Recent Activity</h3>
+      <ul class="space-y-3 text-white/80 text-sm">
+        <li>✔ New user registered</li>
+        <li>✔ Payment received</li>
+        <li>✔ Profile updated</li>
+      </ul>
+    </div>
+
+  </main>
+
+</body>
+</html>
